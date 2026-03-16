@@ -1,0 +1,39 @@
+{
+    "usuarios": [
+        {
+            "nome": "Hugo",
+            "cpf": 0,
+            "emprestados": []
+        },
+        {
+            "nome": "Maria",
+            "cpf": 1,
+            "emprestados": []
+        },
+        {
+            "nome": "Rafa",
+            "cpf": 2,
+            "emprestados": []
+        }
+    ],
+    "livros": [
+        {
+            "titulo": "Café com Deus Pai",
+            "autor": "Pedro",
+            "isbn": 111,
+            "disponibilidade": true
+        },
+        {
+            "titulo": "Armadilhas da Mente",
+            "autor": "Augusto Cury",
+            "isbn": 112,
+            "disponibilidade": true
+        },
+        {
+            "titulo": "Como eu era antes de voce",
+            "autor": "Jojo Myes",
+            "isbn": 113,
+            "disponibilidade": true
+        }
+    ]
+}
